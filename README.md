@@ -18,6 +18,14 @@ My current career direction is at the intersection of **AI Engineering, AI Solut
 
 [linkedin](https://www.linkedin.com/in/syedahuda/) · [github](https://github.com/SyedaHuda09)
 
+## Selected achievements
+
+- **Built a multi-agent medical staffing application** using LangChain, OpenAI and PostgreSQL to support intelligent staffing and shift-allocation workflows.
+- **Developed document-focused AI and RAG applications** that enable natural-language interaction with business documents.
+- **Created Python-based automation solutions** to support data handling and business-process workflows.
+- **Applied machine-learning and analytical techniques** to enterprise risk management and business decision-support work.
+- **Earned a Bachelor's degree in Computer System Engineering**, providing a foundation in software, systems and engineering concepts.
+
 ## Featured repositories
 
 1. **[medical-staffing-multi-agent](https://github.com/SyedaHuda09/medical-staffing-multi-agent)** — Multi-agent AI system for intelligent medical staffing and shift allocation using LangChain, OpenAI and PostgreSQL.
