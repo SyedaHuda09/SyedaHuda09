@@ -1,49 +1,32 @@
-# Huda Mohsin — AI Engineering Portfolio
+### Hi there 👋, I'm Huda Mohsin
 
-Personal portfolio website for **Huda Mohsin**, focused on AI engineering, Generative AI, agentic systems, RAG, document intelligence, automation, and AI technical project delivery.
+#### AI Engineer | GenAI & Agentic AI | AI Solutions & Automation
 
-## Positioning
+AI Engineer with a background in Computer System Engineering and hands-on experience building AI, Generative AI, agentic AI, document intelligence, and automation solutions. I work mainly with Python and modern LLM frameworks to turn business requirements into practical AI applications, including RAG systems, multi-agent workflows, intelligent document processing, SQL-connected AI applications, and API-based services.
 
-**AI Engineer | GenAI & Agentic AI | AI Solutions & Automation**
+My current career direction is at the intersection of **AI Engineering, AI Solutions, and Technical Project Management**. I am particularly interested in building AI products that connect technical implementation with business requirements, stakeholder needs, and reliable project delivery.
 
-The portfolio is designed for recruiter-facing opportunities in AI engineering, AI solutions, automation, and the longer-term intersection of AI and technical project management.
+**Skills:** Python / SQL / LangChain / OpenAI / Hugging Face / RAG / Agentic AI / Multi-Agent Systems / FastAPI / PostgreSQL / AWS Textract / OpenSearch / LangSmith
 
-## Featured work
+- 🤖 I build AI, Generative AI and agentic applications focused on real business problems
+- 🔭 I'm currently focusing on AI engineering, AI solutions and technical project delivery
+- 🎓 Bachelor of Computer System Engineering
+- 🌱 I'm currently learning project management and strengthening my skills in AI product delivery
+- 💬 Ask me about RAG, LLM applications, LangChain, agentic AI, document intelligence and AI automation
+- 📂 Explore my projects: [github.com/SyedaHuda09](https://github.com/SyedaHuda09)
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/syedahuda/)
 
-- **Multi-Agent Medical Staffing & Shift Allocation** — agent orchestration, business rules, PostgreSQL, FastAPI
-- **Document Intelligence & RAG** — document retrieval, grounded answers, and structured extraction
-- **Natural Language SQL Agent** — LLM-assisted SQL workflows with controlled database access
-- **Agentic Financial Research** — retrieval plus deterministic financial tools
-- **Business Automation** — Python and data-processing automation
-- **ML & Decision Support** — machine-learning and analytics work
+[linkedin](https://www.linkedin.com/in/syedahuda/) · [github](https://github.com/SyedaHuda09)
 
-## Core technology
+## Featured repositories
 
-Python · SQL · LangChain · OpenAI · Hugging Face · RAG · Agentic AI · Multi-Agent Systems · FastAPI · PostgreSQL · Automation
+1. **[medical-staffing-multi-agent](https://github.com/SyedaHuda09/medical-staffing-multi-agent)** — Multi-agent AI system for intelligent medical staffing and shift allocation using LangChain, OpenAI and PostgreSQL.
+2. **[Chat-With-Your-Documents-RAG-](https://github.com/SyedaHuda09/Chat-With-Your-Documents-RAG-)** — RAG and document-focused AI applications for natural-language interaction with business documents.
+3. **[Data-Automation](https://github.com/SyedaHuda09/Data-Automation)** — Python-based data and business process automation.
+4. **[ERM_Work_Ml-AI](https://github.com/SyedaHuda09/ERM_Work_Ml-AI)** — Machine-learning and analytical work focused on business decision support.
 
-## Portfolio structure
+## Current direction
 
-- `index.html` — main portfolio page
-- `assets/` — styles, scripts, fonts, images, and resume assets
+**AI Engineering → AI Solutions → Technical Project Management**
 
-## Live site
-
-GitHub Pages:
-
-https://syedahuda09.github.io/
-
-## Repository
-
-https://github.com/SyedaHuda09/SyedaHuda09
-
-## GitHub profile
-
-https://github.com/SyedaHuda09
-
-## LinkedIn
-
-https://www.linkedin.com/in/syedahuda/
-
-## Local development
-
-This is a static HTML/CSS/JavaScript portfolio. Open `index.html` locally or serve the repository with any static web server.
+I am building toward roles where I can combine hands-on AI engineering with requirements analysis, solution design, stakeholder communication, and technical project delivery.
