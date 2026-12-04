@@ -25,7 +25,7 @@ My current career direction is at the intersection of **AI Engineering, AI Solut
 | [Voice-Enabled AI Assistant](https://github.com/SyedaHuda09/Voice-Enabled-AI-Assistant) | Speech input/output combined with document RAG, semantic retrieval and grounded answers |
 | [Multi-Agent Medical Staffing](https://github.com/SyedaHuda09/medical-staffing-multi-agent) | Agent-style workflow stages, deterministic eligibility rules, explainable allocation and API delivery |
 | [AI Engineering Portfolio](https://github.com/SyedaHuda09/Chat-With-Your-Documents-RAG-) | Document intelligence, RAG, agentic research, natural-language SQL and workflow automation examples |
-| [ERM Risk Classification](https://github.com/SyedaHuda09/ERM_Work_Ml-AI) | Reproducible supervised-learning baseline with synthetic data, Random Forest and evaluation metrics |
+| [ERM Risk Classification](https://github.com/SyedaHuda09/ERM_Work_Ml-AI) | Reproducible supervised-learning baseline with synthetic data, Random Forest and evaluation metrics; includes an optional PyTorch MLP demo |
 | [Financial Document Notes Extraction](https://github.com/SyedaHuda09/Financial-Document-Notes-extraction) | Document-focused extraction work |
 | [SEC Financial Data Extraction](https://github.com/SyedaHuda09/SEC-FInancial-Data-Extraction) | Financial data extraction project |
 
