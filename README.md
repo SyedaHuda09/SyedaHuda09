@@ -1,64 +1,62 @@
-### Hi there 👋, I'm Huda Mohsin
+### Hi, I'm Huda Mohsin
 
-#### Machine Learning Engineer | AI Engineer | GenAI, RAG & Agentic AI
+#### Machine Learning Engineer | AI Engineer | Generative AI, RAG & Agentic Systems
 
-I have a background in Computer System Engineering and describe my professional experience as a **Machine Learning Engineer (2023–2025)**. My technical areas include machine learning, deep learning, natural language processing, Generative AI, large language models, retrieval-augmented generation (RAG), and agentic workflows.
+I am a Computer System Engineering graduate with professional experience in machine learning and AI engineering. I have worked across machine learning, deep learning, natural language processing, Generative AI, large language models, retrieval-augmented generation (RAG), and agentic workflows.
 
-I build Python-based AI applications for document intelligence, semantic retrieval, grounded question answering, structured decision support, and multi-step agent-style systems.
-
-My current career direction is at the intersection of **AI Engineering, AI Solutions, and Technical Project Management**.
+I build Python-based applications for document intelligence, semantic retrieval, grounded question answering, structured decision support, and workflow automation. My current direction combines **AI Engineering, AI Solutions, and Technical Project Management**.
 
 **Technical areas:** Python · Machine Learning · Deep Learning · NLP · scikit-learn · LLMs · RAG · LangChain · OpenAI APIs · Agentic Workflows · FastAPI · SQL · PostgreSQL · FAISS
 
-- 🤖 Interested in practical ML, deep learning, NLP and LLM-powered applications
-- 🔎 Building retrieval-augmented systems with source-aware answers
-- 🧩 Exploring agentic workflows with clear tool boundaries and human oversight
-- 🎓 Bachelor of Computer System Engineering
-- 🌱 Strengthening AI solution delivery and technical project management skills
-- 💬 Topics: ML pipelines, NLP, RAG, LLM applications, agentic systems and AI automation
-- 📫 [LinkedIn](https://www.linkedin.com/in/syedahuda/)
+- I develop and experiment with practical ML, deep-learning, NLP, and LLM applications.
+- I build retrieval workflows that connect generated answers to source documents.
+- I design agent-style workflows with explicit tool boundaries and human oversight.
+- I am strengthening my skills in AI solution delivery and technical project management.
+- Topics I work on: ML pipelines, NLP, RAG, LLM applications, agentic systems, and AI automation.
 
-## Featured projects
+[LinkedIn](https://www.linkedin.com/in/syedahuda/)
 
-| Project | Focus |
+## Selected projects
+
+| Project | What I built |
 |---|---|
-| [Voice-Enabled AI Assistant](https://github.com/SyedaHuda09/Voice-Enabled-AI-Assistant) | Speech input/output combined with document RAG, semantic retrieval and grounded answers |
-| [Multi-Agent Medical Staffing](https://github.com/SyedaHuda09/medical-staffing-multi-agent) | Agent-style workflow stages, deterministic eligibility rules, explainable allocation and API delivery |
-| [AI Engineering Portfolio](https://github.com/SyedaHuda09/Chat-With-Your-Documents-RAG-) | Document intelligence, RAG, agentic research, natural-language SQL and workflow automation examples |
-| [ERM Risk Classification](https://github.com/SyedaHuda09/ERM_Work_Ml-AI) | Reproducible supervised-learning baseline with synthetic data, Random Forest and evaluation metrics; includes an optional PyTorch MLP demo |
-| [Financial Document Notes Extraction](https://github.com/SyedaHuda09/Financial-Document-Notes-extraction) | Document-focused extraction work |
-| [SEC Financial Data Extraction](https://github.com/SyedaHuda09/SEC-FInancial-Data-Extraction) | Financial data extraction project |
+| [AI Project Management Copilot](https://github.com/SyedaHuda09/AI-Project-Management-Copilot) | FastAPI MVP with delivery metrics, risk detection, approval-based task proposals, and Jira integration scaffolding |
+| [Voice-Enabled AI Assistant](https://github.com/SyedaHuda09/Voice-Enabled-AI-Assistant) | Voice and text interface for document-based RAG, semantic retrieval, grounded answers, and speech output |
+| [Multi-Agent Medical Staffing](https://github.com/SyedaHuda09/medical-staffing-multi-agent) | Explainable staffing allocation using staged processing, deterministic eligibility rules, and a REST API |
+| [AI Engineering Portfolio](https://github.com/SyedaHuda09/Chat-With-Your-Documents-RAG-) | A collection of document RAG, agentic research, natural-language SQL, and automation examples |
+| [ERM Risk Classification](https://github.com/SyedaHuda09/ERM_Work_Ml-AI) | Reproducible supervised-learning demo using synthetic data, a Random Forest baseline, and evaluation metrics |
+| [Financial Excel Data Automation](https://github.com/SyedaHuda09/Data-Automation) | Python workflow for cleaning and combining spreadsheet rate and floor values |
+| [Financial Document Notes Extraction](https://github.com/SyedaHuda09/Financial-Document-Notes-extraction) | Selenium-based extraction of selected financial-document notes into Excel |
+| [SEC Financial Data Extraction](https://github.com/SyedaHuda09/SEC-FInancial-Data-Extraction) | Modular FastAPI project organized around API, agent, service, and data-processing components |
+| [Amazon CSA Automation](https://github.com/SyedaHuda09/Amazon_CSA_Automation) | FastAPI application with AI-assisted contractor safety audit analysis and structured assessment prompts |
 
 ## Areas of interest
 
 ### Machine Learning & Deep Learning
-- Supervised learning and model evaluation
-- Classification workflows and feature analysis
+- Supervised learning, classification, and model evaluation
 - Reproducible experiments and testing
+- Feature analysis and practical ML pipelines
 
-### Natural Language Processing & LLMs
-- Text processing and language-model applications
-- Prompt design and structured outputs
-- LLM integrations and application boundaries
-
-### RAG & Document Intelligence
-- Document ingestion and chunking
-- Embedding-based retrieval and vector search
-- Context-grounded question answering
-- Source attribution and evaluation
+### NLP, Generative AI & RAG
+- Text processing and LLM application development
+- Document ingestion, chunking, embeddings, and vector retrieval
+- Grounded question answering and source attribution
+- Structured outputs and model integrations
 
 ### Agentic AI & Automation
-- Tool-using and multi-step workflows
-- Task decomposition and orchestration
+- Multi-step workflows and task orchestration
+- Tool-using systems with clear boundaries
 - Deterministic validation for critical business rules
-- Human-in-the-loop design
+- Human-in-the-loop approval patterns
 
-## Engineering principles
+## How I approach engineering
 
-I aim to make AI systems **useful, testable, explainable, and responsible**. I distinguish implemented functionality from roadmap ideas, use synthetic/demo data where appropriate, and avoid publishing confidential employer or customer information.
+I aim to make AI systems useful, testable, explainable, and responsible. I distinguish implemented functionality from planned work, use synthetic or demonstration data where appropriate, and do not publish confidential employer or customer information.
 
-## Career direction
+## Education & direction
 
-**Machine Learning → Generative AI & Agentic Systems → AI Solutions → Technical Project Management**
+**Bachelor of Computer System Engineering**
 
-[LinkedIn](https://www.linkedin.com/in/syedahuda/) · [GitHub repositories](https://github.com/SyedaHuda09?tab=repositories)
+**Career direction:** Machine Learning → Generative AI & Agentic Systems → AI Solutions → Technical Project Management
+
+[GitHub repositories](https://github.com/SyedaHuda09?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/syedahuda/)
